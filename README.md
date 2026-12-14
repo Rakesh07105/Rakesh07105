@@ -1,5 +1,14 @@
-## Hi there 👋
+### Hi there, I'm Rakesh Patel 👋
 
+I'm a 2nd-year **Computer Science & Engineering (AI & ML)** student at **Vidya Vardhaka College of Engineering (VVCE)**, Mysuru. I enjoy turning ideas into working software—from full-stack web applications to machine learning models and interactive tools.
+
+- 🔭 **Currently working on:** Full-stack Java web apps (Spring Boot, Servlets, JSP) & Machine Learning algorithms
+- 🌱 **Exploring:** Applied AI/ML, backend architecture, and C# scripting in Unity
+- 💻 **Tech Stack:** `Python` • `Java` • `C` • `C#` • `Spring Boot` • `SQLite/JDBC` • `Unity`
+- ⚡ **Fun fact:** Outside of coding, I track market charts and manage a retail & e-commerce business.
+
+---
+📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/rakesh-patel-7b40a2298?utm_source=share_via&utm_content=profile&utm_medium=member_android) • [Email](mailto:patelrakesh07105@gmail.com)
 <!--
 **Rakesh07105/Rakesh07105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
